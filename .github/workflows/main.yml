@@ -1,0 +1,20 @@
+#Nome do workflow
+name: Olá mundo
+
+#Evento para rodar o JOB
+on: [push] #Qualquer push para o repositório
+
+#definir jobs
+jobs:
+  # Nome do job
+  dizer-ola:
+    # Qual máquina ele roda
+    runs-on: ubuntu-latest #imagem ubuntu do github
+    #Define o passo a passo
+    steps:
+      #Nome do passo
+      - name: Imprime uma mensagem no console
+        # Comando a ser rodado
+        run: echo "Olá mundo! Meu primeiro github action!"
+      - name: Imprime outra mensagem
+        run: echo "Outra mensagem!"
